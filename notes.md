@@ -8,6 +8,8 @@ Classes are selected in css by typing .classname {args}. Elements are accessed b
 
 Elements are selected in css by their Ids by typing #id tagName {}. Elements are accessed by thier ids in javascript by typing document.getElementById("id"). Looking at the documentation, I see that there are also methods to get elements based on class name, name, tag name, and tag name NS. It seems that Id is the most common method. 
 
+* **soft reset** - to undo a local commit that hasnt been pushed without deleting any of your work, you can run git reset --soft HEAD~1. This will undo the commit and your files will be staged to be committed.
+
 ## html
 
 * **div** - 
