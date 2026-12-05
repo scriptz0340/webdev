@@ -1,3 +1,13 @@
+## tips
+
+* **Use shortcuts** - in vscode you can type "!" at top of hmtl doc and press enter for boiler plate. You can also just type "div" and tab complete the tags. In css you can abbreviate (jcc -> enter = justify-content: center). Saves so much time.
+
+* **Class vs. Id** - both are identifiers, but a class can be used multiple times and is mainly used for styling in css. Id can only be used once in a document and is mainly used to reference elements when writing javascript to add functionality. 
+
+Classes are selected in css by typing .classname {args}. Elements are accessed by class name in javascript by typing document.getElementByClassName("class-name").
+
+Elements are selected in css by their Ids by typing #id tagName {}. Elements are accessed by thier ids in javascript by typing document.getElementById("id"). Looking at the documentation, I see that there are also methods to get elements based on class name, name, tag name, and tag name NS. It seems that Id is the most common method. 
+
 ## html
 
 * **div** - 
@@ -12,5 +22,17 @@
 
 ## css
 
+* **padding** - 
+
+* **margin** -
+
+* **flex** -
+
+* **vh** - 
+
+* **rem** - 
+
+* **box-shadow** - 
+ 
 
 ## javascript
