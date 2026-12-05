@@ -1,11 +1,11 @@
 # Notes 
 
-* **<div>** - 
+* **div** - 
 
-* **<id>** - 
+* **id** - 
 
-* **<class>** - 
+* **class** - 
 
-* **<span>** -
+* **span** -
 
-* **<button>** - 
+* **button** - 
