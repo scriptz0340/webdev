@@ -10,6 +10,8 @@ Elements are selected in css by their Ids by typing #id tagName {}. Elements are
 
 * **soft reset** - to undo a local commit that hasnt been pushed without deleting any of your work, you can run git reset --soft HEAD~1. This will undo the commit and your files will be staged to be committed.
 
+* **cmd + d** - highlight a string in vscode then press cmd + d and it will duplicate the cursor. You can edit all instances of that string in the file by repeatedly pressing cmd + d until you have all of them highlighted.
+
 ## html
 
 * **div** - 
@@ -38,3 +40,9 @@ Elements are selected in css by their Ids by typing #id tagName {}. Elements are
  
 
 ## javascript
+
+* **DOM (Elements)** - 
+
+* **const** - 
+
+* **dataset** - property of the button element that allows you to store custom data. Use this when you want ot do things like adding a true or false field to a button. You can use this on other things too, not just buttons.
