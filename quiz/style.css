@@ -26,14 +26,13 @@ body {
 }
 
 /* SCREENS */ 
-.screen{
+.inactive {
     display: none; /* This makes the screen disappear */
     padding: 2rem;
     text-align: center;
-
 }
 
-.screen-active {
+.active {
     display: block;
     text-align: center;
 }
@@ -53,6 +52,8 @@ body {
 
 .quiz-header {
     margin-bottom: 2rem;
+    justify-content: center;
+    
 }
 
 #question-text {
@@ -60,6 +61,7 @@ body {
     font-size: 1.1rem;
     margin-bottom: 1rem;
     line-height: 1.4;
+    justify-content: center;
 }
 
 .quiz-info {
@@ -74,6 +76,7 @@ body {
     flex-direction: column;
     gap: 10px;
     margin-bottom: 25px;
+    justify-content: center;
 }
 
 .answer-btn {
@@ -112,7 +115,7 @@ body {
     margin-top: 20px;
 }
 
-.progress-bar {
+.progress {
     height: 100%;
     background-color: #e86a33;
     width: 0%;
@@ -162,7 +165,7 @@ button:hover {
 /* RESPONSIVE DESIGN */
 @media (max-width:500px){
     /* When we hit 500px screen size (shrinking window) and below, implement these styles */
-    .screen {
+    .screen-active {
         padding: 1rem;
     }
     #start-screen h1 {
